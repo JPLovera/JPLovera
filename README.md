@@ -1,16 +1,27 @@
-## Hi there 👋
+# Juan Pablo Lovera
 
-<!--
-**JPLovera/JPLovera** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full Stack Developer | JavaScript · React · Node.js · Express · MySQL**
 
-Here are some ideas to get you started:
+Técnico Superior en Desarrollo de Aplicaciones (apps) y Páginas Webs, egresado del Instituto Superior Espiritu Santo. Soy desarrollador de software con experiencia en soluciones web y móviles para clientes reales, desde el análisis de requisitos hasta el desarrollo de la aplicación.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Posadas, Misiones, Argentina
+
+## Tecnologías
+
+| Área | Herramientas |
+| --- | --- |
+| Frontend | HTML5, CSS3, JavaScript, React, Material UI, Redux |
+| Backend | Node.js, Express.js, APIs REST |
+| Bases de datos | SQL, MySQL |
+| Desarrollo móvil | Kotlin, Android Studio |
+| Herramientas | Git, GitHub, Postman |
+
+## En qué estoy trabajando
+
+Construyendo un nuevo portfolio de proyectos propios, con foco en soluciones de negocio, calidad de software y aprendizaje continuo. Me interesa incorporar automatización de procesos e inteligencia artificial a mis capacidades de desarrollo.
+
+## Contacto
+
+Estoy abierto a oportunidades laborales y colaboraciones profesionales.
+
+[LinkedIn](https://www.linkedin.com/in/juan-pablo-lovera-6030962ab/)
